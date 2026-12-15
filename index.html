@@ -40,10 +40,11 @@
         <section>
             <h2>Get Started Now</h2>
             <p>Join thousands of users who are boosting their productivity with SmartTrack.</p>
-            <form>
+            <form id="newsletter-form" novalidate>
                 <label for="email">Sign up for our newsletter:</label><br><br>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" aria-describedby="form-status" required>
                 <button type="submit">Subscribe</button>
+                <p id="form-status" role="status" aria-live="polite"></p>
             </form>
             <p>Or <a href="#">Download our free productivity guide</a> to get started.</p>
         </section>
