@@ -100,3 +100,46 @@ footer a {
     color: #4CAF50;
     margin: 0 5px;
 }
+
+/* Form feedback and keyboard accessibility */
+input[type="email"]:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 3px;
+}
+
+#form-status {
+    margin-top: 10px;
+    min-height: 1.6em;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 32px 16px;
+    }
+
+    header h1 {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 14px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    input[type="email"] {
+        display: block;
+        width: 100%;
+        max-width: none;
+    }
+
+    button {
+        width: 100%;
+    }
+}
